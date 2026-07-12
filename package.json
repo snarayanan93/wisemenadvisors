@@ -1,0 +1,14 @@
+{
+  "name": "wisemen-advisors-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static marketing site for Wisemen Advisors. Served locally by a zero-dependency Node server and deployed as a static site on Vercel.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

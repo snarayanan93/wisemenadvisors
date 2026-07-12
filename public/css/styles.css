@@ -582,7 +582,7 @@ h1,h2,h3 { font-family:'Playfair Display',serif; line-height:1.15 }
   width:220px;
   max-width:min(220px, 52vw);
   height:auto;
-  aspect-ratio:280 / 166;
+  /* aspect-ratio:280 / 166; */
   object-fit:contain;
   object-position:center;
   display:block;
@@ -595,7 +595,7 @@ h1,h2,h3 { font-family:'Playfair Display',serif; line-height:1.15 }
   width:260px;
   max-width:100%;
   height:auto;
-  aspect-ratio:280 / 166;
+  /* aspect-ratio:280 / 166; */
   object-fit:contain;
   object-position:center;
   display:block;
